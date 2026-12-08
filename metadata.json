@@ -1,0 +1,6 @@
+{
+  "name": "핏가이드 (FitGuide)",
+  "description": "초개인화 헬스 가이드, 3D 근육 타깃 코칭, 기구 스캔 및 실시간 운동 기록 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
